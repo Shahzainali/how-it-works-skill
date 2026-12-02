@@ -1,0 +1,11 @@
+{
+  "name": "how-it-works",
+  "owner": { "name": "Shahzain Ali" },
+  "plugins": [
+    {
+      "name": "how-it-works",
+      "source": "./",
+      "description": "See how your code works: animated, step-by-step visual pages traced from your real code."
+    }
+  ]
+}

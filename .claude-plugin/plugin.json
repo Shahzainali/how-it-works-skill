@@ -1,0 +1,10 @@
+{
+  "name": "how-it-works",
+  "description": "See how your code works: animated flow pages traced from your real code, architecture maps, concept cards, quizzes and teach-while-building.",
+  "version": "0.1.0",
+  "author": { "name": "Shahzain Ali" },
+  "homepage": "https://github.com/Shahzainali/how-it-works-skill",
+  "repository": "https://github.com/Shahzainali/how-it-works-skill",
+  "license": "MIT",
+  "keywords": ["learning", "visualization", "mentor", "onboarding", "education", "code-explanation"]
+}
